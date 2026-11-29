@@ -4,6 +4,12 @@
 
 Activepieces (no-code agent platform) · AI structured extraction · TypeScript verification step · Gmail human-in-the-loop approval · Google Drive · Google Sheets
 
+## ▶ Demo video (under 1 minute, captioned, no sound)
+[![contract-intake-agent demo video](docs/demo-poster.jpg)](docs/demo.mp4)
+
+Click the image to play it on GitHub, or [download it](https://github.com/sihlangu-mthembu/contract-intake-agent/raw/main/docs/demo.mp4). Everything shown comes from real runs.
+
+
 ---
 
 ## Why
