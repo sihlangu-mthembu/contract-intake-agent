@@ -114,7 +114,8 @@ export const code = async (inputs: any) => {
   <p style="font-size:11px;color:#9ca3af">Reviewed by: ${e(aiSource)} + code verification. Automated first-pass review against a demonstration playbook. Not legal advice.</p></div>`;
 
   // 5) draft reply to the counterparty (only used if disapproved)
-  const asks = issues.filter((c: any) => c.ask).map((c: any, i: number) => `<li><b>${NAMES[c.rule]}</b> (clause: "${e((c.quote || 'missing').slice(0, 120))}"): ${e(c.ask)}</li>`).join('');
+  const clip = (q: string, n: number) => q.length <= n ? q : q.slice(0, n).replace(/\s+\S*$/, '') + '…';
+  const asks = issues.filter((c: any) => c.ask).map((c: any, i: number) => `<li><b>${NAMES[c.rule]}</b> (clause: "${e(clip(c.quote || 'missing', 140))}"): ${e(c.ask)}</li>`).join('');
   const draft = `<p>Hi,</p><p>Thank you for sending through the ${e(ai.contract_type || 'agreement')}. We have reviewed it and would like to propose the following changes before signing:</p><ol>${asks}</ol><p>Happy to discuss on a call if helpful.</p><p>Kind regards,<br>Mthembu Advisory</p>`;
 
   const today = new Date().toISOString().slice(0, 10);
