@@ -46,11 +46,16 @@ Log row in Contract Register   Log row in Contract Register
 Twelve rules in [`playbook/playbook.md`](playbook/playbook.md), including governing law (SA law, SA courts or AFSA), liability caps, indemnities, auto-renewal, termination for convenience, payment terms (≤ prime + 2%), **POPIA** (s19 safeguards, s22 breach notification, operator terms), **cross-border transfer (s72)**, confidentiality, IP and data ownership, exclusivity, and price escalation. Scoring: HIGH 25 · MEDIUM 10 · LOW 3. A total of 40 or more means escalate to legal; 15 to 39 means approve with changes.
 
 ## Guardrails
-- **The AI must prove its claims.** Each finding carries a quote, and code checks that the quote appears verbatim in the contract. Quotes that don't are marked *⚠ not found in contract* in the review email.
-- **Second opinion on the rules that matter most.** Governing law, POPIA, unlimited liability and auto-renewal are re-checked with plain text matching. If the AI passes a clause that the rule check flags, the email says so.
+- **The AI must prove its claims.** Each finding carries a quote, and code checks that the quote appears verbatim in the contract (tolerating PDF line-break hyphenation and smart quotes, while rejecting fabricated quotes and trivial `< 3`-word / `< 15`-char stub quotes). Quotes that fail are marked *⚠ not found in contract* in the review email.
+- **10-rule deterministic cross-check.** Governing law (`R1`), uncapped liability (`R2`), one-sided indemnities (`R3`), auto-renewal (`R4`), payment terms & late interest (`R6`), POPIA (`R7`), cross-border transfers without POPIA s72 (`R8`), supplier IP/data grab (`R10`), exclusivity (`R11`), and excessive/unilateral price escalation (`R12`) are all independently re-checked in code. Even under a prompt-injected AI returning `OK` on all 12 rules, code overrides it and flags the disagreement.
+- **Fail-safe on scanned / empty PDFs & duplicate rules.** Empty or unreadable PDF text (`< 50` chars) escalates automatically as **HIGH** (*Escalate to legal*) instead of failing open; duplicate AI rule entries are merged rather than double-counted.
+- **Security & register hygiene.** Review emails escape `& < > " '`, email subjects / Drive filenames strip CRLF control characters, and Google Sheets register fields neutralise OWASP formula triggers (`=`, `+`, `-`, `@`, `\t`, leading spaces before `=+-@`).
 - **Graceful degradation.** If the first AI call fails, the flow retries on a stronger model. If that fails too, the email still goes out with rule-based checks and says the AI was unavailable.
 - **A person decides.** Nothing is filed, logged or drafted until someone clicks. Replies to the counterparty are left as drafts, never sent.
 - **Sample data only.** The repo's contracts are fictional. The playbook is a demonstration, not legal advice.
+
+## Real-data evaluation (`real/RESULT.md`)
+Evaluated on **7 unseen 2015–2022 SEC EDGAR commercial contracts (2.48 MB)** (`real/PLAN.md` → frozen `83f74b1` → `real/RESULT.md`): **4 / 5 marks passed** — **7 / 7** foreign-law detection and **63 / 63 (100%)** planted SA-playbook violation recall under a prompt-injected all-OK AI with **0** false alarms on clean contracts, 100% quote-integrity & security pass, **`3.59x` faster** scanning than baseline `69ea220` while running 2.5× more rules (`5.70 s → 1.59 s`, `8x–15x` faster on warm-JIT 250–600 KB contracts; missed the `< 150 ms` absolute cap on two cold-start documents), and **7 / 7** cross-platform offline tests passing (`node --test tests/test_review.mts tests/test_hardening.mts`).
 
 ## Engineering notes (lessons from building it)
 - **Free-text AI was unreliable here.** On this platform, the free-text AI step sometimes returned only the first line of its answer, or stopped mid-JSON. Switching to the platform's *structured extraction* action with a strict JSON schema fixed it.
@@ -67,7 +72,8 @@ Twelve rules in [`playbook/playbook.md`](playbook/playbook.md), including govern
 | `playbook/playbook.md` | The 12-rule playbook |
 | `samples/*.pdf` | Three fictional contracts: low, medium and high risk |
 | `scripts/make_samples.py` | Generates the sample PDFs |
-| `tests/test_review.mts` | Offline tests for the verifier (`node --experimental-strip-types tests/test_review.mts`) |
+| `tests/test_review.mts`, `tests/test_hardening.mts` | Offline cross-platform tests for the verifier (`node --test tests/test_review.mts tests/test_hardening.mts`) |
+| `real/PLAN.md`, `real/RESULT.md` | Pre-registered evaluation plan and held-back real SEC EDGAR contract benchmark results |
 
 ## Run it yourself
 1. Create a free Activepieces Cloud account and connect Gmail, Google Drive and Google Sheets.
