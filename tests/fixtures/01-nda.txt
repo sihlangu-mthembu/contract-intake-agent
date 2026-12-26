@@ -1,0 +1,45 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+This Agreement is entered into on 1 December 2026 between Mthembu Advisory (Pty) Ltd (registration
+number 2019/481223/07), of 14 Bree Street, Cape Town ("Mthembu") and Karoo Analytics (Pty) Ltd
+(registration number 2016/220981/07), of 3 Dorp Street, Stellenbosch ("Karoo"), each a "Party".
+1. Purpose
+1.1 The Parties wish to explore a joint data-analytics proposal for a municipal client ("the Purpose") and
+may disclose Confidential Information to each other for that Purpose only.
+2. Confidential Information
+2.1 "Confidential Information" means all information disclosed by a Party, in any form, that is marked
+confidential or would reasonably be understood to be confidential, excluding information that is or
+becomes public through no fault of the recipient, was lawfully known to the recipient beforehand, or is
+independently developed.
+3. Obligations
+3.1 Each Party shall keep the other Party's Confidential Information confidential, use it only for the
+Purpose, and disclose it only to employees and advisers who need to know it and are bound by
+equivalent obligations.
+4. Personal information
+4.1 To the extent Confidential Information includes personal information, each Party shall process it in
+accordance with the Protection of Personal Information Act 4 of 2013 (POPIA), implement appropriate
+security safeguards as required by section 19, and notify the other Party without undue delay of any
+security compromise as contemplated in section 22.
+5. Term
+5.1 This Agreement commences on the date of signature and continues for 2 (two) years. The
+confidentiality obligations survive for 3 (three) years after termination.
+6. Return of information
+6.1 On written request, each Party shall return or destroy the other Party's Confidential Information
+within 10 business days.
+7. No licence
+7.1 No licence or ownership of any intellectual property is granted by disclosure. Each Party retains all
+rights in its own information.
+8. Liability
+8.1 Each Party's total liability under this Agreement is limited to R500 000, except for wilful or deliberate
+breach of confidentiality.
+9. Governing law
+9.1 This Agreement is governed by the laws of the Republic of South Africa. Disputes shall be referred
+to arbitration under the rules of the Arbitration Foundation of Southern Africa (AFSA) in Cape Town.
+10. General
+10.1 This Agreement is the entire agreement on its subject matter and may only be amended in writing
+signed by both Parties.
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 1
+
+Signed for and on behalf of each party by its duly authorised representative.
+_________________________ _________________________
+All names in this document are fictional.
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 2

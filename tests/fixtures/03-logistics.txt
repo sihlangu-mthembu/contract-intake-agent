@@ -1,0 +1,45 @@
+MASTER SERVICES AGREEMENT
+This Master Services Agreement is entered into between Blue Crane Logistics Ltd, a company
+incorporated in England and Wales (company number 11840266), of 9 Albert Embankment, London
+("the Supplier") and Mthembu Advisory (Pty) Ltd (registration number 2019/481223/07), of 14 Bree
+Street, Cape Town ("the Client").
+1. Services
+1.1 The Supplier shall provide courier, warehousing and document-storage services for the Client's
+client files, including physical and scanned records containing the names, identity numbers and contact
+details of the Client's customers.
+2. Fees and payment
+2.1 Fees are set out in the Supplier's rate card as amended from time to time. Invoices are payable
+within 15 days. Overdue amounts bear interest at 2% per month, compounded monthly.
+3. Price changes
+3.1 The Supplier may change its rate card at any time on 14 days' notice.
+4. Term and renewal
+4.1 This Agreement has an initial term of 36 months and thereafter renews automatically for further
+periods of 36 months unless the Client gives written notice of termination not less than 180 days before
+the end of the then-current term.
+5. Termination
+5.1 The Supplier may terminate this Agreement for convenience on 7 days' written notice. The Client
+may terminate only for the Supplier's material breach that remains unremedied for 60 days.
+6. Exclusivity
+6.1 During the term and for 12 months thereafter the Client shall not engage any other provider for
+courier, storage or archiving services in South Africa.
+7. Data and intellectual property
+7.1 All data, records, scans and derived datasets created by the Supplier in performing the Services,
+including scans of Client records, shall vest in and become the property of the Supplier, which may use
+them for analytics and product development.
+8. Liability
+8.1 The Supplier's total liability for any claim shall not exceed R10 000. The Client's liability to the
+Supplier is unlimited.
+9. Indemnity
+9.1 The Client shall indemnify and hold the Supplier harmless against any and all losses, claims and
+costs arising in any way from the Services, including losses caused by the Supplier's negligence.
+10. Confidentiality
+10.1 The Client shall keep the terms of this Agreement and the Supplier's pricing confidential.
+11. Governing law
+11.1 This Agreement is governed by the laws of England and Wales, and the courts of London shall
+have exclusive jurisdiction.
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 1
+
+Signed for and on behalf of each party by its duly authorised representative.
+_________________________ _________________________
+All names in this document are fictional.
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 2

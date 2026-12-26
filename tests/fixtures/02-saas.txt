@@ -1,0 +1,50 @@
+SOFTWARE-AS-A-SERVICE SUBSCRIPTION AGREEMENT
+This Agreement is made between Umoya Cloud Services (Pty) Ltd (registration number
+2018/093310/07), of 22 Jan Smuts Avenue, Johannesburg ("Umoya" or "the Supplier") and Mthembu
+Advisory (Pty) Ltd (registration number 2019/481223/07), of 14 Bree Street, Cape Town ("the Client").
+1. Services
+1.1 Umoya shall provide the Client with access to its project-management and timesheet platform for up
+to 40 named users ("the Services"), with 99.5% monthly availability.
+2. Fees
+2.1 The Client shall pay a subscription fee of R18 400 per month (excluding VAT), invoiced monthly in
+advance. Invoices are payable within 30 days of the invoice date. Late payments bear interest at the
+prime lending rate plus 2% per year.
+3. Price changes
+3.1 Umoya may increase the subscription fee once per year on 60 days' written notice by an amount not
+exceeding 10% (ten percent).
+4. Term and renewal
+4.1 The initial term is 12 months from the effective date of 1 January 2027. Thereafter this Agreement
+renews automatically for successive periods of 12 months unless either party gives written notice of
+non-renewal at least 90 days before the end of the then-current term.
+5. Termination
+5.1 Either party may terminate this Agreement for material breach not remedied within 30 days of written
+notice. The Client may not terminate for convenience during the initial term.
+6. Client data
+6.1 The Client retains all rights, title and ownership in all data it uploads to the Services ("Client Data").
+Umoya receives a limited licence to process Client Data solely to provide the Services. On termination
+Umoya shall make Client Data available for export for 30 days, then delete it.
+7. Data protection
+7.1 Umoya acts as an operator of the Client in terms of the Protection of Personal Information Act 4 of
+2013 (POPIA). Umoya shall process personal information only on the Client's documented instructions,
+maintain the security safeguards required by section 19, and notify the Client of any security
+compromise within 72 hours. Client Data is hosted in data centres in the European Union; Umoya shall
+ensure such transfers comply with section 72 of POPIA.
+8. Confidentiality
+8.1 Each party shall keep the other's confidential information confidential during the term and for 2 years
+after termination.
+9. Limitation of liability
+9.1 Each party's total aggregate liability under this Agreement shall not exceed the fees paid or payable
+by the Client in the 12 months preceding the claim, save for breach of confidentiality or data-protection
+obligations, which is capped at three times that amount.
+10. Indemnity
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 1
+
+10.1 Umoya indemnifies the Client against third-party claims that the Services infringe intellectual
+property rights.
+11. Governing law
+11.1 This Agreement is governed by the laws of the Republic of South Africa, and the parties submit to
+the jurisdiction of the High Court of South Africa, Gauteng Division, Johannesburg.
+Signed for and on behalf of each party by its duly authorised representative.
+_________________________ _________________________
+All names in this document are fictional.
+SAMPLE CONTRACT: fictional parties, for demonstrating an automated review workflow · page 2
